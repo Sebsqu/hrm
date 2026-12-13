@@ -37,7 +37,8 @@ class HandleInertiaRequests extends Middleware
     {
         return [
             ...parent::share($request),
-            //
+            'user' => fn () => $request->user()
+                ? $request->user()->only('id', 'name', 'email') : null
         ];
     }
 }

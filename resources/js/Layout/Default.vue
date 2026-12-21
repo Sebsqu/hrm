@@ -3,7 +3,7 @@
 </script>
 
 <template>
-    <main class="min-h-screen bg-red-400">
+    <main class="min-h-screen">
         <slot />
     </main>
 </template>

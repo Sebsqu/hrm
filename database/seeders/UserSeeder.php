@@ -17,7 +17,7 @@ class UserSeeder extends Seeder
         DB::table('users')->insert([
             'name' => 'Tomasz Kowalik',
             'email' => 'tomaszkowalik@gmail.com',
-            'password' => Hash::make('KOwalik1@')
+            'password' => Hash::make('KOwalik12#')
         ]);
     }
 }
